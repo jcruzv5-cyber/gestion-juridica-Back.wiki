@@ -4,8 +4,8 @@
 
 [backlog Sprint 1](backlog-sprint-1)
 
-* [Requerimientos](Requerimientos)
+[Requerimientos](Requerimientos)
 
-* [Historias Usuario](historias_usuario)
+[Historias Usuario](historias_usuario)
 
 ***
