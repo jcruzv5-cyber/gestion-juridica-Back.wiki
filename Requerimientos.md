@@ -4,9 +4,7 @@ espacio donde iran los requerimientos del proyecto
 
 ***
 
-|Ingeniero de RQ| Usuario Funcional | Revisado | Fecha |
-|-|-|-|-|
-|Juan Diego Cruz|Abogado|--|--/--/--|
+
 
 | Nro. | Descripción |
 |--|--|
