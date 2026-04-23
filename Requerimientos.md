@@ -9,12 +9,12 @@ espacio donde iran los requerimientos del proyecto
 |Juan Diego Cruz|Abogado|--|--/--/--|
 
 | Nro. | Descripción |
-|-|-|
-|1.| El sistema debe permitir registrar abogados mediante un formulario que almacene la información necesaria del profesional para su gestión dentro del sistema. |
-|2.| El sistema debe permitir registrar clientes mediante un formulario que almacene su información personal y de contacto para asociarlos posteriormente a casos jurídicos. |
-|3.| El sistema debe permitir registrar un caso jurídico asociado a un cliente previamente registrado dentro del sistema. |
-|4.| El sistema debe permitir editar el seguimiento de un caso jurídico para mantener actualizada la información del proceso. |
-|5.| El sistema debe permitir registrar pagos asociados a un caso jurídico, almacenando la información correspondiente a cada pago realizado. |
-|6.| El sistema debe permitir consultar un listado general de clientes registrados en el sistema. |
-|7.| El sistema debe permitir consultar un listado general de casos jurídicos registrados en el sistema. |
-|8.| El sistema debe permitir consultar un listado general de abogados registrados en el sistema. |
+|--|--|
+| 1. | El sistema debe permitir registrar abogados mediante un formulario que contenga los campos: nombres, apellidos, tipo de documento, número de documento, tarjeta profesional, correo electrónico, teléfono, especialidad, dirección y estado. El registro solo debe completarse cuando todos los campos obligatorios estén diligenciados correctamente. |
+| 2. | El sistema debe permitir registrar clientes mediante un formulario que contenga los campos: nombres, apellidos, tipo de documento, número de documento, correo electrónico, teléfono principal, teléfono secundario, dirección, ciudad, barrio y estado. El registro solo debe completarse cuando todos los campos obligatorios estén diligenciados correctamente y el número de documento no exista previamente en la base de datos. |
+| 3. | El sistema debe permitir registrar un caso jurídico asociado a un cliente previamente registrado. El formulario del caso debe contener los campos: cliente asociado, abogado responsable, título del caso, descripción del caso, tipo de caso, fecha de creación y estado inicial. El sistema no debe permitir registrar un caso sin cliente asociado. |
+| 4. | El sistema debe permitir editar el seguimiento de un caso jurídico existente. Cada seguimiento debe registrar la fecha del seguimiento, descripción del avance, observaciones y usuario responsable de la actualización. Los cambios realizados deben quedar asociados al caso jurídico correspondiente. |
+| 5. | El sistema debe permitir registrar pagos asociados a un caso jurídico existente. Cada pago debe contener los campos: caso jurídico, fecha de pago, valor pagado, concepto del pago, medio de pago y observaciones. El sistema no debe permitir registrar pagos para casos jurídicos inexistentes. |
+| 6. | El sistema debe permitir consultar un listado general de clientes registrados mostrando en una tabla los campos: nombres, apellidos, tipo de documento, número de documento, correo electrónico, teléfono principal y estado. Cada fila debe corresponder a un cliente único registrado en el sistema. |
+| 7. | El sistema debe permitir consultar un listado general de casos jurídicos registrados mostrando en una tabla los campos: identificador del caso, cliente asociado, abogado responsable, título del caso, tipo de caso, estado y fecha de creación. Cada fila debe corresponder a un caso jurídico único registrado en el sistema. |
+| 8. | El sistema debe permitir consultar un listado general de abogados registrados mostrando en una tabla los campos: nombres, apellidos, tipo de documento, número de documento, tarjeta profesional, correo electrónico, teléfono, especialidad y estado. Cada fila debe corresponder a un abogado único registrado en el sistema. |
