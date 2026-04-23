@@ -6,6 +6,6 @@
 | [HU004](HU004) | Editar seguimiento de caso | S | Alta | juan |
 | [HU005](HU005) | Registrar pagos al caso | M | Alta | javier |
 | [HU006](HU006) | Listar clientes | M | Media | |
-| [HU007](HU007) | Listar casos | M | Alta | |
+| [HU007](HU007) | Listar casos | M | Alta | juan |
 | [HU008](HU008) | Listar abogados | S | Alta | |
 |
