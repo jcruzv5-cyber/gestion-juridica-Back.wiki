@@ -23,6 +23,3 @@ HU002 | Registrar Cliente |  |  |  |  | odin
 HU003 | Registrar caso |  |  |  |  | hernan
 HU004 | Editar seguimiento de caso |  |  |  |  | juan
 HU005 | Registrar pagos al caso |  |  |  |  | javier
-HU006 | Listar clientes |  |  |  |  | 
-HU007 | Listar casos |  |  |  |  | 
-HU008 | Listar abogados |  |  |  |  | 
