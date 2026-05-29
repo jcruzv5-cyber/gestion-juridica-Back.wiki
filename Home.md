@@ -1,2 +1,3 @@
 
 
+JurisLex es una aplicación web de gestión jurídica diseñada para centralizar y agilizar los procesos básicos de un despacho o consultorio legal. El sistema permite registrar y administrar clientes, abogados, casos y pagos, ofreciendo una interfaz organizada y moderna para el seguimiento de la información. Su objetivo es facilitar el control operativo, mejorar la trazabilidad de los casos y apoyar la administración de los servicios jurídicos en un solo lugar.
