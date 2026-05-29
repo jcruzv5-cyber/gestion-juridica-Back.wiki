@@ -18,8 +18,8 @@
 
 Código | Historia de Usuario | PHU | Sprint 1 | Sprint 2 | Sprint 3 | Responsable
 -- | -- | -- | -- | -- | -- | --
-HU001 | Registrar Abogado |  |  |  |  | adrian
-HU002 | Registrar Cliente |  |  |  |  | odin
-HU003 | Registrar caso |  |  |  |  | hernan
-HU004 | Editar seguimiento de caso |  |  |  |  | juan
-HU005 | Registrar pagos al caso |  |  |  |  | javier
+HU001 | Registrar Abogado |  |x  |  |  | adrian
+HU002 | Registrar Cliente |  | x |  |  | odin
+HU003 | Registrar caso |  | x |  |  | hernan
+HU004 | Editar seguimiento de caso |  | x |  |  | juan
+HU005 | Registrar pagos al caso |  | x |  |  | javier
